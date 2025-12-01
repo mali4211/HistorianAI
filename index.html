@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Historia – AI History Chat</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <div>
+        <h1>Historia</h1>
+        <p>Your AI history companion</p>
+      </div>
+      <div class="mode-select">
+        <label for="mode">Mode</label>
+        <select id="mode">
+          <option value="historian">Historian (Explain)</option>
+          <option value="roleplay">Roleplay (Talk to figures)</option>
+          <option value="alt-history">Alt-History (What if?)</option>
+        </select>
+      </div>
+    </header>
+
+    <main class="chat-container" id="chat-container">
+      <!-- Messages get inserted here -->
+    </main>
+
+    <footer class="input-bar">
+      <textarea
+        id="user-input"
+        rows="1"
+        placeholder="Ask about any event, period, or figure in history..."
+      ></textarea>
+      <button id="send-btn">Send</button>
+    </footer>
+  </div>
+
+  <div class="loading-indicator" id="loading-indicator">
+    Thinking…
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
