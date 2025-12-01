@@ -196,6 +196,5 @@ Rafay Malik
 Developer & Creator
 History & AI enthusiast
 
-📄 License
 
-This project is licensed under MIT — feel free to modify and build upon it.
+Feel free to modify and build upon it :)
